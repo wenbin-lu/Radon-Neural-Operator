@@ -13,7 +13,7 @@ Radon Neural Operator (RNO) is a novel neural operator that performs operator le
 <p align="center">
   <img src="fig/framework.webp" width="80%" alt="Framework">
 <br><br>
-<b>Figure 1.</b> Overview of the Radon-Enhanced Neural Operator framework.
+<b>Figure 1.</b> Overview of the Radon Neural Operator framework.
 </p>
 
 ## Method
