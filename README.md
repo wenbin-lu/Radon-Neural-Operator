@@ -23,7 +23,6 @@ Our approach combines:
 - **Physics-Attention Mechanism**: A structured attention module for capturing non-local dependencies in PDE fields through physics-aware token interactions
 - **Radon Transform Module**: Forward and inverse Radon projections that map spatial fields into the sinogram domain for geometry-aware global feature extraction
 - **Sinogram-Domain Convolution**: Convolutional operations over projection angles for learning fine-grained local patterns and adaptive angle reweighting
-- **Residual Reconstruction Path**: Skip connections that preserve original spatial information during inverse projection while improving reconstruction stability and discretization robustness
 
 ## Installation
 
