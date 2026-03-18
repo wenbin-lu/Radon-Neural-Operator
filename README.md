@@ -66,7 +66,7 @@ python exp_darcy.py \
 
 ## Results
 
-Our method achieves competitive performance on Darcy flow prediction tasks, demonstrating the effectiveness of integrating Radon transform with neural operators for PDE solving.
+Our method achieves state-of-the-art (SOTA) results on several datasets, demonstrating the effectiveness of integrating Radon transform with neural operators for PDE solving.
 
 <p align="center">
   <img src="fig/Radon%20Block.webp" width="60%" alt="Radon Block">
