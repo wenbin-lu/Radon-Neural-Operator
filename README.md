@@ -91,7 +91,7 @@ If you find this repository useful, please cite our paper.
 We thank the following repositories for their valuable code and datasets:
 
 - [Neural Operator](https://github.com/neuraloperator/neuraloperator)
-- [Transolver](https://github.com/thuml/Latent-Spectral-Models)
+- [Transolver](https://github.com/thuml/Transolver)
 - [QBI_radon](https://github.com/QBioImaging/QBI_radon) - GPU-accelerated differentiable Radon transform implementation [[DOI](https://doi.org/10.5281/zenodo.16416059)]
 
 ---
